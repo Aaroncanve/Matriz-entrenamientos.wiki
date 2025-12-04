@@ -1,6 +1,6 @@
 El proyecto está diseñado para crecer de forma gradual. A continuación se presentan los requerimientos y mejoras que se planea implementar en futuras versiones:
 
-Funcionalidades previstas
+**Funcionalidades previstas**
 
 Incorporar la posibilidad de editar los entrenamientos directamente desde la interfaz, permitiendo actualizar estatus y fechas sin modificar el código.
 
@@ -10,7 +10,7 @@ Integrar filtros y búsqueda para localizar rápidamente empleados o cursos espe
 
 Implementar un diseño más dinámico para facilitar la lectura y navegación dentro de la matriz.
 
-Mejoras técnicas
+**Mejoras técnicas**
 
 Migrar la estructura del proyecto a un repositorio que permita separar modularmente HTML, CSS y JavaScript.
 
@@ -18,7 +18,7 @@ Explorar la posibilidad de integrar almacenamiento local (localStorage) para gua
 
 Preparar una futura versión que pueda conectarse con una base de datos o API en caso de que el proyecto evolucione.
 
-Documentación futura
+**Documentación futura**
 
 Ampliar la guía de usuario final con ejemplos visuales.
 
