@@ -1,0 +1,3 @@
+El proyecto Matriz de Entrenamientos es una herramienta diseñada para administrar, visualizar y organizar los entrenamientos y certificaciones del personal dentro de una empresa. Su objetivo es facilitar la actualización, consulta y trazabilidad de la información relacionada con habilidades, cursos, estatus y cumplimiento.
+
+Este sistema surge como una solución ligera y accesible cuando no es posible utilizar entornos de desarrollo complejos. Para este proyecto se utilizó CodePen como plataforma principal de ejecución, garantizando disponibilidad desde cualquier dispositivo con internet y sin necesidad de instalación local.
