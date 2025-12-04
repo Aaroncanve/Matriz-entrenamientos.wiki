@@ -1,44 +1,58 @@
-Este documento explica el flujo de trabajo para contribuir al proyecto Matriz de Entrenamientos utilizando buenas prácticas de GitHub.
+Esta guía explica cómo cualquier usuario puede contribuir al proyecto siguiendo un flujo de trabajo ordenado en GitHub. Los pasos permiten mantener el repositorio limpio, trazable y con cambios controlados.
 
-Reglas básicas
+Clonar el repositorio
 
-Toda nueva funcionalidad debe desarrollarse en un branch separado.
+Para obtener una copia del proyecto en tu equipo, ejecuta:
 
-No se realizan cambios directamente en main.
+git clone https://github.com/Aaroncanve/Matriz-entrenamientos.git
 
-Todo cambio debe pasar por un Pull Request.
 
-Flujo de contribución
-1. Crear una rama nueva
+Después de clonar, entra al proyecto:
+
+cd Matriz-entrenamientos
+
+Crear un nuevo branch
+
+Antes de realizar cualquier cambio, es necesario crear una rama independiente para esa funcionalidad o corrección:
+
 git checkout -b feature/nueva-funcionalidad
 
-2. Realizar los cambios necesarios
 
-Editar archivos, corregir errores o agregar funciones.
+Esta rama permitirá trabajar sin afectar el código principal.
 
-3. Hacer commits claros
+Realizar cambios y registrar commits
+
+Modifica los archivos necesarios y registra tus cambios de manera clara:
+
 git add .
-git commit -m "Descripción breve del cambio realizado"
+git commit -m "Descripción breve y clara del cambio realizado"
 
-4. Subir la rama
+Subir la rama al repositorio remoto
+
+Para enviar tus cambios a GitHub:
+
 git push origin feature/nueva-funcionalidad
 
-5. Crear un Pull Request
+Crear el Pull Request (PR)
 
-Seleccionar develop como rama destino.
+Ir al repositorio en GitHub.
 
-Agregar descripción del cambio.
+Seleccionar la rama que creaste.
 
-Enviar para revisión.
+Dar clic en “Compare & Pull Request”.
 
-6. Esperar la aprobación
+Describir los cambios realizados.
 
-Una vez aprobado, se realiza el merge y la funcionalidad pasa a formar parte del proyecto.
+Enviar el Pull Request hacia la rama develop o la rama indicada por el proyecto.
 
-Issues y discusión
+Esperar la revisión y el merge
 
-Puedes crear un Issue para reportar errores, solicitar nuevas funciones o comentar sobre alguna parte del sistema.
+Una vez enviado el PR:
 
-Versionado
+El administrador del repositorio revisará tu aporte.
 
-El repositorio utiliza etiquetas (tags) y releases para llevar control del historial del proyecto.
+Se discutirán ajustes si es necesario.
+
+Finalmente, el PR será aprobado y fusionado (merge) en la rama principal correspondiente.
+
+Con este proceso se garantiza que todas las contribuciones pasen por revisión y mantengan la calidad del proyecto.
