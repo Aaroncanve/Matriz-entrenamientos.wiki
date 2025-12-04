@@ -1,6 +1,6 @@
 Esta guía explica cómo cualquier usuario puede contribuir al proyecto siguiendo un flujo de trabajo ordenado en GitHub. Los pasos permiten mantener el repositorio limpio, trazable y con cambios controlados.
 
-Clonar el repositorio
+**Clonar el repositorio**
 
 Para obtener una copia del proyecto en tu equipo, ejecuta:
 
