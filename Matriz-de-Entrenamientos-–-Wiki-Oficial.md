@@ -1,0 +1,2 @@
+Bienvenido a la Wiki del proyecto Matriz de Entrenamientos.
+Aquí encontrarás toda la documentación relacionada con el funcionamiento del sistema, su arquitectura, proceso de instalación, uso y lineamientos para contribuir al desarrollo.
